@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Information Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+    <form action="/submit-form" method="post">
+        
+        <p>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+            <label for="matric_number">Matric Number:</label>
+            <input type="text" id="matric_number" name="matric_number" required>
+        </p>
+
+        <p>
+            *Gender:*
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other_gender" name="gender" value="other">
+            <label for="other_gender">Other</label>
+        </p>
+
+        <p>
+            <label for="department">Department:</label>
+            <input type="text" id="department" name="department" required>
+        </p>
+
+        <p>
+            <label for="state_of_origin">State of Origin:</label>
+            <select id="state_of_origin" name="state_of_origin" required>
+                <option value="">-- Select Your State --</option>
+                <option value="osun">Osun</option>
+                <option value="adamawa">Adamawa</option>
+                <option value="Ibadan">Ibadan</option>
+                <option value="anambra">Anambra</option>
+                <option value="lagos">Lagos</option>
+                <option value="rivers">Rivers</option>
+                <option value="Enugu">Enugu</option>
+                <option value="other">Other/Non-listed</option>
+            </select>
+        </p>
+
+        ---
+        
+        <p>
+            *Favorite Course(s) (Select all that apply):*
+            <ul>
+                <li>
+                    <input type="checkbox" id="course_a" name="favorite_course" value="MTH 201">
+                    <label for="course_a">MTH 201</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="course_b" name="favorite_course" value="CYB 201">
+                    <label for="course_b">CYB 201</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="course_c" name="favorite_course" value="SEN 201">
+                    <label for="course_c">SEN 201</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="course_d" name="favorite_course" value="FIC 201">
+                    <label for="course_d">FIC 201</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="course_e" name="favorite_course" value="COS 201">
+                    <label for="course_e">COS 201</label>
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            <input type="submit" value="Submit Information">
+        </p>
+
+    </form>
+
+</body>
+</html>
